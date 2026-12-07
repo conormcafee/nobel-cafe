@@ -17,7 +17,7 @@ const ChristmasHeroInlineButton = ({ href, label }) => {
 };
 
 const prices = [
-  { id: 0, label: "Sit in", price: `15.95` },
+  { id: 0, label: "Sit in", price: `17.95` },
   { id: 1, label: "Takeaway*", price: `15.50` },
 ];
 
